@@ -1,0 +1,11 @@
+CoTran RENDER-01 — placeholder kỹ thuật tự tạo, không phải thiết kế chính thức.
+Nguồn: tools/build_placeholders.py, chỉ vẽ hình học bằng Pygame, không tải mạng.
+characters/placeholder_units.png: sprite sheet 128x80, hai frame 64x80.
+Frame phe 1: (0,0,64,80); phe 2: (64,0,64,80).
+Điểm neo chuẩn hóa (0.5,1.0), tọa độ đặt là vị trí chân.
+terrain, environment, effects: PNG tương ứng, có alpha khi cần.
+ui, audio, fonts: chỉ chuẩn bị cấu trúc, chưa thêm manager audio/animation.
+Font giao diện vẫn dùng font hệ thống theo GUI-01; không kèm file font Windows.
+Ảnh cache là Surface dùng chung, renderer chỉ đọc/blit, không sửa ảnh gốc.
+Nếu thiếu sheet quân, tự trở về X/O. Nếu thiếu terrain/environment/effect,
+dùng nền cũ hoặc bỏ trang trí tương ứng. Không ảnh hưởng luật, click hoặc AI.
